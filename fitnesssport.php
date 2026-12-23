@@ -61,23 +61,6 @@
                 </li>
                 <li>
                     <div class="article">
-                        <h3>AH-Gruppe</h3>
-                        <p>
-                            Die größte Breitensportabteilung ist die AH. Im Winterhalbjahr wird jeden Freitag ausgiebig
-                            Gymnastik gemacht. Das Angebot ist sehr beliebt, da es für alle Altersgruppen geeignet ist. Nach der
-                            Gymnastik wird noch Hallenhockey oder Fußball gespielt. Den Abschluss dieses Freitags bildet der
-                            gesellige Abend in der Vereinsgaststätte. Montags und Mittwochs finden noch Saunaabende statt. Im
-                            Sommerhalbjahr kann man sich, je nach Geschmack, den Paddlern anschließen, die den heimischen
-                            Altrhein befahren oder den Radfahrern, die Touren rund um Lampertheim machen. Wanderungen und
-                            Kameradschaftsabende runden das Jahresprogramm ab. Die sangesfreudige Gruppe ist auch bei der WSV-
-                            Faßnacht aktiv. Sie sind als "Fidele Paddler" ein fester Bestandteil der Prunksitzungen.
-                            <br>
-                            <input type="button" class="button" value="Kontakt" onclick="window.location.href='#contactCard'">
-                        </p>
-                    </div>
-                </li>
-                <li>
-                    <div class="article">
                         <h3>Rücken-Fitness</h3>
                         <p>
                             Bei uns sind die Kurse geprüft. Wer sich überzeugen will, kommt mittwochs in die WSV Sporthalle:
